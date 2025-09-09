@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCII Art Viewer</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace; /* Monospaced font */
+            background-color: #000000; /* Black background */
+            color: #ffffff; /* White text */
+            padding: 20px;
+        }
+        .ascii-art-container {
+            width: 1000%; /* Set a fixed width for the container */
+            overflow-x: auto; /* Add horizontal scrollbar if necessary */
+        }
+        pre {
+            white-space: pre-wrap; /* Preserve whitespace */
+            font-size: {{font_size}}px; /* Adjust the font size as needed */
+            margin: 0; /* Remove default margin */
+            padding: 0; /* Remove default padding */
+			transform: scale(1, .75);
+        }
+    </style>
+</head>
+<body>
+    <h1>ASCII Art Viewer</h1>
+    <p>Here's some ASCII art:</p>
+    <div class="ascii-art-container" id="ascii-art-output">
+        <pre>{{art}}                              
+        </pre>
+    </div>
+
+</body>
+</html>
